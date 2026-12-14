@@ -19,4 +19,4 @@
 |  12 | 08  | 08  | Ujian Tengah Seemester  | [UTS](https://drive.google.com/file/d/1HaHH549ucRdvR78h_D0e37WOwUT9gP9F/view?usp=sharing "UTS")| [Repository](https://github.com/skydash3113-sketch/mobile/tree/main/UTS%20mobile%20praktikum "Repository")|
 |  13 | 09  | 09  | Akses Lokasi dengan GPS di Flutter  | [Modul 12](https://drive.google.com/file/d/10aUCMuEaEVU38gw723WFQteQE2OBN8_J/view?usp=sharing "Modul 12")| [Repository](./modul_12)|
 |  14 | 10  | 10  | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API  | [Modul 13](https://drive.google.com/file/d/1rOINBYm-zRJ-UaPujt5P4hqreucP691w/view?usp=sharing "Modul 13")| [Repository](./modul_13)|
-|  14 | 11  | 11  | Ujian Akhir Semester  | [Laporan UAS](https://drive.google.com/file/d/12oLMVn6X460gDB_xag5f1y8vFBRsLFOj/view?usp=sharing "Modul 13")| [Repository](./UAS)|
+|  14 | 11  | 11  | Ujian Akhir Semester  | [Laporan UAS](https://drive.google.com/file/d/1IVYIFYjtcQPf9cYcCS0Kuvjm1krtRB-2/view?usp=sharing "Modul 13")| [Repository](./UAS)|
